@@ -173,12 +173,14 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 .map{font-size:15px;color:var(--tea)}
 @media(max-width:700px){.duo{grid-template-columns:minmax(0,1fr)}}
 .kind{font-family:"Shippori Mincho",serif;font-size:19px;color:var(--ink)!important;margin:-4px 0 14px}
+.emblem{display:block;width:clamp(96px,13vw,136px);aspect-ratio:1;height:auto;object-fit:cover;margin:0 auto 2px;border-radius:50%;-webkit-mask-image:radial-gradient(circle,#000 56%,transparent 71%);mask-image:radial-gradient(circle,#000 56%,transparent 71%)}
+.brand .mini{width:34px;height:34px;object-fit:cover;border-radius:50%;background:#F5F8F5;border:1px solid var(--edge)}
 </style>
 </head>
 <body>
 
 <header class="nav"><div class="in">
-  <a class="brand" href="#top"><i>指圧</i>Physis</a>
+  <a class="brand" href="#top"><img class="mini" src="physis.jpg" alt="">Physis</a>
   <nav class="links" aria-label="Menu">
     <a href="#shiatsu">Shiatsu</a><a href="#pratiques">Pratiques</a><a href="#seance">Séance</a><a href="#parcours">Parcours</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a>
   </nav>
@@ -210,7 +212,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
           <path d="M298 36 C292 22 304 12 296 -2 C290 -14 300 -26 294 -40"/>
         </g>
       </svg>
-      <div class="name"><h1>Physis</h1><span>Tarciso Varela</span></div>
+      <div class="name"><img class="emblem" src="physis.jpg" width="375" height="348" alt="Dessin d'un praticien donnant un shiatsu, emblème de Physis"><h1>Physis</h1><span>Tarciso Varela</span></div>
     </div>
     <p class="lead">Shiatsu, Chi Nei Tsang et naturopathie à Sucy-en-Brie. Un temps pour relâcher les tensions, respirer et revenir à soi.</p>
     <div class="cta"><a class="btn main" href="#contact">Prendre rendez-vous</a><a class="btn" href="#shiatsu">Découvrir le shiatsu</a></div>
