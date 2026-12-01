@@ -175,6 +175,8 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 .kind{font-family:"Shippori Mincho",serif;font-size:19px;color:var(--ink)!important;margin:-4px 0 14px}
 .emblem{display:block;width:clamp(96px,13vw,136px);aspect-ratio:1;height:auto;object-fit:cover;margin:0 auto 2px;border-radius:50%;-webkit-mask-image:radial-gradient(circle,#000 56%,transparent 71%);mask-image:radial-gradient(circle,#000 56%,transparent 71%)}
 .brand .mini{width:34px;height:34px;object-fit:cover;border-radius:50%;background:#F5F8F5;border:1px solid var(--edge)}
+.map-note{font-size:15px;color:var(--soft)}
+#tarifs .glyph{top:auto;bottom:clamp(20px,3vw,40px)}
 </style>
 </head>
 <body>
@@ -309,7 +311,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 <section class="band mist" id="tarifs"><div class="in split"><div class="glyph" aria-hidden="true"><span class="han">茶</span><small>chá, le thé</small></div>
   <div>
     <h2>Tarifs</h2>
-    <p>Règlement sur place. Annulation gratuite jusqu'à 24 heures avant la séance.</p>
+    <p>Un tarif unique pour chaque pratique. Règlement sur place, à la fin de la séance.</p>
     <svg class="ill still" viewBox="0 0 300 180" aria-hidden="true">
       <rect x="0" y="160" width="300" height="4" rx="2" fill="var(--ink)" opacity=".35"/>
       <g filter="url(#brush)">
@@ -326,11 +328,10 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
   </div>
   <div>
     <table class="prices">
-      <tr><td><b>Séance découverte</b><small>Première séance, échange compris, environ 1 h 15</small></td><td>45 €</td></tr>
-      <tr><td><b>Séance de shiatsu</b><small>Environ 1 h</small></td><td>55 €</td></tr>
-      <tr><td><b>Trois séances</b><small>À utiliser dans les trois mois</small></td><td>150 €</td></tr>
+      <tr><td><b>Séance au cabinet</b><small>Shiatsu, Chi Nei Tsang ou naturopathie, à Sucy-en-Brie</small></td><td>70 €</td></tr>
+      <tr><td><b>Séance à domicile</b><small>Je me déplace chez vous, dans un rayon de 15 km autour de <span style="white-space:nowrap">Sucy-en-Brie</span></small></td><td>90 €</td></tr>
     </table>
-    <p class="sample">Tarifs d'exemple, à confirmer par Tarciso.</p>
+
   </div>
 </div></section>
 
@@ -340,7 +341,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
     <dl class="coord">
       <div><dt>Téléphone</dt><dd><a href="tel:+33645855140">06 45 85 51 40</a></dd></div>
       <div><dt>E-mail</dt><dd class="todo" id="mailtext">à compléter</dd></div>
-      <div><dt>Lieu</dt><dd>Physis<br>2 bis, rue de Montaleau<br>94370 Sucy-en-Brie<br><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=2%20bis%20rue%20de%20Montaleau%2094370%20Sucy-en-Brie">Voir sur la carte</a></dd></div>
+      <div><dt>Lieu</dt><dd>Physis<br>2 bis, rue de Montaleau<br>94370 Sucy-en-Brie<br><span class="map-note">Ou à domicile, dans un rayon de 15 km</span><br><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=2%20bis%20rue%20de%20Montaleau%2094370%20Sucy-en-Brie">Voir sur la carte</a></dd></div>
       <div><dt>Horaires</dt><dd class="todo">à compléter</dd></div>
     </dl>
     <form id="f" novalidate>
