@@ -371,9 +371,9 @@ details p{margin:0 0 10px}
 
 <script>
 {
-  const EMAIL = ""; // adresse de Tarciso, à renseigner
+  const EMAIL = "tjfv1978@gmail.com"; // adresse de Tarciso
   document.getElementById('y').textContent = new Date().getFullYear();
-  if (EMAIL) { const m = document.getElementById('mailtext'); m.textContent = EMAIL; m.classList.remove('todo'); }
+  if (EMAIL) { const m = document.getElementById('mailtext'); m.innerHTML = '<a href="mailto:' + EMAIL + '">' + EMAIL + '</a>'; m.classList.remove('todo'); }
   const f = document.getElementById('f'), msg = document.getElementById('msg');
   f.addEventListener('submit', e => {
     e.preventDefault();
